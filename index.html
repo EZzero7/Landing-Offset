@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OFFSET - Reemplazamos tus ideas por realidad</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">
+                <img src="assets/LOGOFFSET (1).png" alt="OFFSET Logo" onerror="this.style.display='none'; document.querySelector('.logo-fallback').style.display='flex';">
+                <!-- Fallback si no carga la imagen -->
+                <div class="logo-fallback">
+                    <div class="logo-circle"></div>
+                    OFFSET
+                </div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <!-- Video de fondo -->
+        <div class="hero-video">
+            <video autoplay muted loop id="bg-video">
+                <source src="videos/WhatsApp Video 2025-09-20 at 23.22.25.mp4" type="video/mp4">
+                <!-- Fallback para navegadores que no soportan video -->
+                Tu navegador no soporta el elemento video.
+            </video>
+            <!-- Overlay para mejorar legibilidad del texto -->
+            <div class="video-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>Reemplazamos tus <span class="hero-highlight">ideas</span> por realidad</h1>
+            <p>Sublimación e Impresión 3D de alta calidad para hacer realidad tus proyectos más creativos</p>
+            <a href="#contacto" class="cta-button">Comienza tu proyecto</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <h2 class="section-title reveal">Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">🎨</div>
+                    <h3>Sublimación</h3>
+                    <p>Personaliza remeras 100% algodon con diseños únicos. Utilizamos la mejor tecnología de sublimación para garantizar colores vibrantes y durabilidad excepcional.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">🖨️</div>
+                    <h3>Impresión 3D</h3>
+                    <p>Convertimos tus ideas en objetos reales. Desde figuras de varios tamañps hasta piezas decorativas, utilizamos materiales de alta calidad y detalladas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <h2 class="section-title reveal">Galería de Trabajos</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal">
+                    <img src="assets/galeria/tresh remera.jpeg" alt="Sublimación - remera">
+                    <div class="gallery-item-overlay">
+                        <h4>Remera Sublimada</h4>
+                        <p>Sublimación en algodon</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item reveal">
+                    <img src="assets/galeria/mascara.jpeg" alt="Impresión 3D - mascara">
+                    <div class="gallery-item-overlay">
+                        <h4>mascara 3D</h4>
+                        <p>Mascara juego</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item reveal">
+                    <img src="assets/galeria/gurren lagann remera.jpeg" alt="Sublimación - Remera">
+                    <div class="gallery-item-overlay">
+                        <h4>Remera Personalizada</h4>
+                        <p>Diseño full color en algodón premium</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item reveal">
+                    <img src="assets/galeria/kratos.jpeg" alt="Impresión 3D - Miniatura">
+                    <div class="gallery-item-overlay">
+                        <h4>Miniatura Detallada</h4>
+                        <p>Alta precisión en resina fotopolimérica</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item reveal">
+                    <img src="assets/galeria/harry potter remera.jpeg" alt="Sublimación - remera">
+                    <div class="gallery-item-overlay">
+                        <h4>Remera tematica</h4>
+                        <p>Sublimación duradera</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item reveal">
+                    <img src="assets/galeria/trofeo.jpeg" alt="Impresión 3D - trofeo">
+                    <div class="gallery-item-overlay">
+                        <h4>Trofeo 3D</h4>
+                        <p>Diseño para premiasiones</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Contactanos</h2>
+            <div class="contact-content">
+                <div class="contact-info reveal">
+                    <h3>¿Listo para hacer realidad tu idea?</h3>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📱</div>
+                        <div>
+                            <strong>Teléfono:</strong><br>
+                            266-4299072
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📧</div>
+                        <div>
+                            <strong>Email:</strong><br>
+                            offset.emp@gmail.com
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div>
+                            <strong>Ubicación:</strong><br>
+                            San Luis, Argentina
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form reveal">
+                    <div class="form-group">
+                        <input type="text" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Tu email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Tu teléfono">
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Contanos sobre tu proyecto" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button" style="width: 100%;">Enviar mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 OFFSET. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
